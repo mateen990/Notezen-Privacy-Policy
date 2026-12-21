@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notezen Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Notezen, an offline-first notes and checklists app by Mateen Haider Studio.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F7F2E8;
+      --text: #17231D;
+      --heading: #1B4332;
+      --link: #1B4332;
+      --muted: #45564D;
+      --border: #D9D2C5;
+      --card: #EFE9DC;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E1713;
+        --text: #EAF2ED;
+        --heading: #EAF2ED;
+        --link: #7ED6A4;
+        --muted: #AFC2B7;
+        --border: #24362D;
+        --card: #14221C;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 36px 0 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .wordmark {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--heading);
+      text-decoration: none;
+    }
+
+    .tagline {
+      margin: 2px 0 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    main {
+      padding: 32px 0 48px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--heading);
+    }
+
+    .meta-card {
+      margin: 18px 0 32px;
+      padding: 16px 18px;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.95rem;
+    }
+
+    .meta-card p {
+      margin: 4px 0;
+    }
+
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 1.28rem;
+      line-height: 1.35;
+      color: var(--heading);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration-thickness: 2px;
+    }
+
+    footer {
+      padding: 24px 0 40px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="wordmark">Notezen</div>
+      <p class="tagline">Calm notes. Clear mind.</p>
+    </header>
+
+    <main>
+      <h1>Notezen Privacy Policy</h1>
+
+      <div class="meta-card">
+        <p><strong>Effective date:</strong> December 21, 2026</p>
+        <p><strong>Developer:</strong> Mateen Haider Studio</p>
+        <p><strong>Contact:</strong> <a href="mailto:mateenstudio.support@gmail.com">mateenstudio.support@gmail.com</a></p>
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>Notezen is a notes and checklists app. It works fully offline and does not require an account. Notezen has no ads, does not sell your data, and does not use analytics or tracking.</p>
+
+      <h2>2. Information we handle</h2>
+      <ul>
+        <li><strong>Guest mode:</strong> your notes, checklists, settings, and local achievement progress are stored only on your device, in an encrypted local database (and on-device app preferences). We do not receive them.</li>
+        <li><strong>Optional account:</strong> if you choose to sign in with Google, we receive your email address and display name through Firebase Authentication. If you use sync, your notes and checklists (and your account profile containing your user ID, email address, and display name) are stored in Google Firebase (Cloud Firestore) and linked to your account so you can open them on your other devices.</li>
+        <li><strong>Backups and exports:</strong> backup files and <code>.txt</code> exports are created by you and saved where you choose. We never receive them. A backup can be protected with a password you set (AES-256 encryption).</li>
+        <li><strong>Diagnostics:</strong> we do not collect analytics or usage data. Google Play may give us anonymous crash and performance reports (Android vitals).</li>
+      </ul>
+
+      <h2>3. How we use information</h2>
+      <p>We use information only to provide the app's features: showing your notes, signing you in, and syncing your notes between your devices.</p>
+
+      <h2>4. Sharing</h2>
+      <p>We do not sell or share your personal information with third parties for advertising or any other purpose. Google Firebase processes account and sync data on our behalf as a service provider (<a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>). When you share a note with the Android share sheet, you decide where it goes.</p>
+
+      <h2>5. Security</h2>
+      <p>Your local database is encrypted on your device using SQLCipher with a key protected by the Android Keystore, and Android cloud auto-backup for app data is disabled. Data sent to Google Firebase is protected with HTTPS in transit and encrypted at rest by Google Firebase. No method of storage or transmission is completely secure.</p>
+
+      <h2>6. Retention and deleting your data</h2>
+      <p>Notes you delete move to Trash and are automatically permanently deleted from your device after 30 days (and Trash syncs deletions while signed in).</p>
+      <ul>
+        <li><strong>Guest data:</strong> delete your notes, clear the app's data in Android Settings, or uninstall the app.</li>
+        <li><strong>Account and synced data:</strong> open <strong>More &gt; Settings (gear icon) &gt; Account &gt; Delete account</strong> (also linked under <strong>Privacy &gt; Delete account</strong>) in the app, type <strong>DELETE</strong>, and confirm. This permanently deletes your Firebase account, your synced notes and checklists, and your sync records from our servers. Notes saved on your device remain on your device as guest notes. For security, Firebase may ask you to sign in again before deleting your account. You can also request deletion by emailing <a href="mailto:mateenstudio.support@gmail.com?subject=Delete%20my%20Notezen%20account">mateenstudio.support@gmail.com</a> from the address linked to your account; we process requests within 30 days.</li>
+      </ul>
+
+      <h2>7. Permissions</h2>
+      <p>Notezen uses internet access and network state checks for optional Google sign-in and cloud sync, and the Android file picker for importing and exporting files you choose. It does not access your contacts, location, camera, or microphone, and it does not send notifications. (Some bundled AndroidX, WorkManager, and Google libraries include standard background/system manifest permissions required for Google sign-in and background sync scheduling.)</p>
+
+      <h2>8. Children</h2>
+      <p>Notezen is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
+
+      <h2>9. Changes</h2>
+      <p>If we change this policy we will update the effective date above.</p>
+
+      <h2>10. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, email us at <a href="mailto:mateenstudio.support@gmail.com">mateenstudio.support@gmail.com</a>.</p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Mateen Haider Studio</p>
+      <div class="footer-links">
+        <a href="mailto:mateenstudio.support@gmail.com">Contact support</a>
+        <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
